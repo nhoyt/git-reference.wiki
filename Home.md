@@ -1,1 +1,1 @@
-Welcome to the git-reference wiki!
+[Basics](wiki/Basics)

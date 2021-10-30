@@ -30,10 +30,10 @@ option to only list directories.
 
 ## Specific file
 
-### Compare <filename> with version in <commit-hash> commit
+### Compare `<filename>` with version in <commit-hash> commit
 
     git diff <commit-hash> <filename>
 
-### Compare <filename> in two branches
+### Compare `<filename>` in two named branches
 
     git diff <branch-1>..<branch-2> <path/to/filename>

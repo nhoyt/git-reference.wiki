@@ -4,5 +4,5 @@
 * [Merge](wiki/Merge)
 * [Miscellaneous](wiki/Miscellaneous)
 * [Remotes](wiki/Remotes)
-* [Reset & Revert]
+* [Reset & Revert](wiki/Reset-&-Revert)
 * [Tags](wiki/Tags)

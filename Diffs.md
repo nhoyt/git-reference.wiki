@@ -21,6 +21,14 @@
 
     git diff HEAD^
 
+### Compare current commit and the first parent of its first parent
+
+    git diff HEAD~2
+
+### Compare current commit to two commits back, taking merges into account
+
+    git diff HEAD^2
+
 ### Compare two branches
 
     git diff <branch-1>..<branch-2>

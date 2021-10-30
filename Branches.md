@@ -83,10 +83,9 @@ Rename the local branch
 
     git branch -m master main
 
-    # Output of status will show that 'main' branch is still tracking the remote 'master'
+The output of `git status` will show that 'main' branch is still tracking the remote 'master':
 
-    git status
-    .. On branch main ... Your branch is up to date with 'origin/master'
+    git status    # Your branch is up to date with 'origin/master'
 
 Push the renamed 'main' branch and reset the upstream branch
 

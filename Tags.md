@@ -2,7 +2,7 @@
 
 ### All tags with first line of annotation
 
-    git tag -n    # -n implies -l
+    git tag -n    # -n implies --list (-l)
 
 ### All tags that match `<reg-exp>` pattern
 

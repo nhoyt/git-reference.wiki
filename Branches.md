@@ -24,7 +24,7 @@ new branch.
 
 ### Local branches only
 
-    git branch  =>  git branch --list
+    git branch    # implies --list (-l)
 
 You can use the -v switch to get information on the commit that HEAD
 points to for each branch

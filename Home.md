@@ -1,1 +1,3 @@
-[Basics](wiki/Basics)
+* [Basics](wiki/Basics)
+* [Branches](wiki/Branches)
+

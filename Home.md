@@ -1,3 +1,6 @@
+## Git Reference
+
+### Table of Contents
 * [Basics](wiki/Basics)
 * [Branches](wiki/Branches)
 * [Diffs](wiki/Diffs)

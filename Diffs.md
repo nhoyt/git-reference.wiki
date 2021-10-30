@@ -1,14 +1,20 @@
 ## Multiple files
 
-### Working copy files and last commit
+### Notation
+
+* `HEAD` refers to the current commit
+* `HEAD^` refers to first parent of `HEAD`, equiv. to `HEAD~1`
+* If `HEAD` has two parents as the result of a merge, `HEAD~2` refers to second parent of `HEAD`
+
+### Compare working copy files to current commit
 
     git diff
 
-### Working copy files and already-staged files
+### Compare working copy files to already-staged files
 
     git diff --cached
 
-### Last commit and previous commits
+### Compare current commit and its first parent
 
     git diff HEAD^
 
@@ -21,10 +27,10 @@ option to only list directories.
 
 ## Specific file
 
-### `<filename>` and previous commit
+### Compare <filename> with version in <commit-hash> commit
 
     git diff <commit-hash> <filename>
 
-### `<filename>` between two branches
+### Compare <filename> in two branches
 
     git diff <branch-1>..<branch-2> <path/to/filename>

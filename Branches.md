@@ -57,12 +57,12 @@ Note: The default for `[remote-name]` is `origin`
 
 ### Rename `master` branch to `main`
 
-Change directory to local working copy and checkout 'master'
+Change directory to local working copy and checkout `master`
 
     cd path/to/my-project
     git checkout master
 
-Make sure 'master' branch is up to date
+Make sure `master` branch is up to date
 
     git fetch -p
     git pull
@@ -72,11 +72,11 @@ Rename the local branch
 
     git branch -m master main
 
-The output of `git status` will show that 'main' branch is still tracking the remote 'master':
+The output of `git status` will show that `main` branch is still tracking the remote `master`:
 
     git status    # Your branch is up to date with 'origin/master'
 
-Push the renamed 'main' branch and reset the upstream branch
+Push the renamed `main` branch and reset the upstream branch
 
     git push -u origin main
 
@@ -88,7 +88,7 @@ Update the default branch on GitHub
     2. Instead, click the 'arrows' icon to 'Switch to another branch'
     3. Select the 'main' branch and then select 'Update'
 
-Delete the master branch on remote (from local working copy)
+Delete the `master` branch on remote (from local working copy)
 
     git push origin --delete master
 

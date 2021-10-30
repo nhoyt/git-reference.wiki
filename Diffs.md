@@ -5,6 +5,7 @@
 * `HEAD` refers to the current commit
 * `HEAD^` refers to first parent of `HEAD`, equiv. to `HEAD~1`
 * If `HEAD` has two parents as the result of a merge, `HEAD~2` refers to second parent of `HEAD`
+* If `HEAD` has only one parent, `HEAD~2` refers to the parent's parent.
 
 ### Compare working copy files to current commit
 

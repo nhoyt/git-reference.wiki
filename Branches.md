@@ -55,17 +55,6 @@ Note: The default for `[remote-name]` is `origin`
 
 ## Misc. Commands
 
-### Create a new orphan branch and checkout
-
-    git checkout --orphan <new-branch-name>
-
-Then use this command to clear the working directory:
-
-    git rm --cached -r .
-
-NOTE: Issue first commit before switching to another branch or
-your changes will (apparently) be lost.
-
 ### Rename `master` branch to `main`
 
 Change directory to local working copy and checkout 'master'
@@ -102,3 +91,14 @@ Update the default branch on GitHub
 Delete the master branch on remote (from local working copy)
 
     git push origin --delete master
+
+### Create a new orphan branch and checkout
+
+    git checkout --orphan <new-branch-name>
+
+Then use this command to clear the working directory:
+
+    git rm --cached -r .
+
+NOTE: Issue first commit before switching to another branch or
+your changes will (apparently) be lost.

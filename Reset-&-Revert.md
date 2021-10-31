@@ -9,7 +9,8 @@ you can remove it from the index with:
 
 ### Unstage all files that have been added to the index
 
-After the following command, the index will match the HEAD commit:
+After the following command, the index will match the HEAD commit.
+Note that any changes you have made will remain in your working copy.
 
     git reset
 

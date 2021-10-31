@@ -1,3 +1,5 @@
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+
 ## Modify the index
 
 ### Unstage file that has been staged for commit

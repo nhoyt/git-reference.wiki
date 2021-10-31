@@ -1,4 +1,4 @@
-## Get Info
+## Before merging, view diffs or files to be merged
 
 ### See diffs between one branch and another branch
 
@@ -12,7 +12,7 @@ As another example, before merging `<branch-name>` into the
 
     git diff <branch-name> main
 
-### View list of files that will be merged
+### View list of files that will be merged with `git pull`
 
 First, fetch refs from origin remote, then use `git log` command:
 

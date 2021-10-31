@@ -1,3 +1,5 @@
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+
 ## Syncing a fork with upstream repository
 
 First, create a remote that references the original repo from which

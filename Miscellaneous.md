@@ -10,17 +10,21 @@ repo:
 
     git fetch upstream
 
-Checkout your fork's local `main` branch:
+Checkout the local branch into which you want to merge the upstream changes:
 
-    git checkout main
+    git checkout <local-branch-name>
 
-Merge the changes from `upstream/main`:
+Merge the changes from `upstream/<branch-name>`:
 
-    git merge upstream/main
+    git merge upstream/<branch-name>
 
 If necessary, push the changes to the fork's `origin`:
 
     git push origin main
+
+Lastly, you probably want to delete the 'upstream' remote:
+
+    git remote remove upstream
 
 ## Using `git pull --rebase`
 

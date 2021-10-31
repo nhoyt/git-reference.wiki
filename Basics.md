@@ -1,4 +1,4 @@
-[Back to TOC](wiki)
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki/)
 
 ## 1. Getting Started
 

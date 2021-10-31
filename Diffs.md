@@ -17,11 +17,11 @@
 
     git diff --cached
 
-### Compare current commit and its first parent
+### Compare current commit to its first parent
 
     git diff HEAD^
 
-### Compare current commit and the first parent of its first parent
+### Compare current commit to the first parent of its first parent
 
     git diff HEAD~2
 
@@ -29,7 +29,7 @@
 
     git diff HEAD^2
 
-### Compare two branches
+### Compare all files in two branches
 
     git diff <branch-1>..<branch-2>
 

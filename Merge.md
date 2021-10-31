@@ -1,4 +1,4 @@
-[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+[Back to TOC](Home)
 
 ## Before merging, view diffs or files to be merged
 

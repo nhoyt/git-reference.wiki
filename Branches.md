@@ -1,3 +1,5 @@
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+
 ## Create / checkout
 
 When you create a new branch, unless you use the `--orphan` switch,

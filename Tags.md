@@ -18,17 +18,17 @@
 
     git tag -a <tag-name> <commit-hash>
 
-### Push tag to remote repository
+### Push tag to origin remote
 
     git push origin <tag-name>
 
-### Push all tags to remote
+### Push all tags to origin remote
 
     git push origin --tags
 
 ## Delete a tag
 
-### Delete tag locally and on remote
+### Delete tag locally and on origin remote
 
     git tag --delete <tag-name>
 

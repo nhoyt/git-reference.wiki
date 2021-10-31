@@ -1,3 +1,5 @@
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+
 ## Before merging, view diffs or files to be merged
 
 ### See diffs between one branch and another branch

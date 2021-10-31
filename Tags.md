@@ -1,3 +1,5 @@
+[Back to TOC](https://github.com/nhoyt/git-reference/wiki)
+
 ## List tags
 
 ### All tags with first line of annotation

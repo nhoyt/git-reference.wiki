@@ -16,7 +16,7 @@ As another example, before merging `<branch-name>` into the
 
 First, fetch refs from origin remote, then use `git log` command:
 
-    git fetch
+    git fetch    # Implies 'git fetch origin'
     git log --stat HEAD..origin
 
 ## `merge` command

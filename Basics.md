@@ -1,4 +1,4 @@
-[Back to TOC](../Home)
+[Back to TOC](Home)
 
 ## 1. Getting Started
 

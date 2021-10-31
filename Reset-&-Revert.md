@@ -7,6 +7,10 @@ you can remove it from the index with:
 
     git reset HEAD <filename>
 
+### Unstage all files that have been added to the index
+
+    git reset
+
 ## Modify working copy file(s)
 
 ### Replace working copy file with version currently in the index

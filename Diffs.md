@@ -25,7 +25,7 @@
 
     git diff HEAD~2
 
-### Compare current commit to two commits back, taking merges into account
+### Compare current commit to two commits back, including merged commits
 
     git diff HEAD^2
 

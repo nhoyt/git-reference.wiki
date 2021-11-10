@@ -122,3 +122,12 @@ Note: If you get the warning: 'ignoring broken ref refs/remotes/origin/HEAD',
 you can fix this with the following command:
 
     git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/main
+
+### Unset tracking branch after deleting `master` branch on origin
+
+    git branch --unset-upstream
+
+### Reset tracking branch on origin to main
+
+    git branch --set-upstream-to=origin/main main
+

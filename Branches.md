@@ -82,6 +82,13 @@ Push the renamed `main` branch and reset the upstream branch
 
     git push -u origin main
 
+Update the default branch on GitLab
+
+    In Settings > Repository > Default branch
+
+    1. Select 'main' from the dropdown list
+    2. Select 'Save'
+
 Update the default branch on GitHub
 
     In Settings > Branches > Default branch
@@ -93,6 +100,11 @@ Update the default branch on GitHub
 Delete the `master` branch on remote (from local working copy)
 
     git push origin --delete master
+
+If you get the following warning: 'ignoring broken ref refs/remotes/origin/HEAD',
+use the following command:
+
+    git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/main
 
 ### Create a new orphan branch and checkout
 

@@ -97,22 +97,22 @@ GitLab: Update the default branch
 
     In Settings > Repository > Default branch
 
-    1. Select `main` from the dropdown list
-    2. Select 'Save'
+1. Select `main` from the dropdown list
+2. Select 'Save'
 
 GitLab: Delete the `master` branch on remote (from gitlab.com)
 
     In Repository > Branches
 
-    1. Delete the `master` branch (select trash can and confirm)
+1. Delete the `master` branch (select trash can and confirm)
 
 GitHub: Update the default branch
 
     In Settings > Branches > Default branch
 
-    1. Don't click the 'pencil' icon to 'Rename branch'
-    2. Instead, click the 'arrows' icon to 'Switch to another branch'
-    3. Select the 'main' branch and then select 'Update'
+1. Don't click the 'pencil' icon to 'Rename branch'
+2. Instead, click the 'arrows' icon to 'Switch to another branch'
+3. Select the `main` branch and then select 'Update'
 
 GitHub: Delete the `master` branch on remote (from local working copy)
 

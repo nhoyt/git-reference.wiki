@@ -1,8 +1,6 @@
 [Back to TOC](Home)
 
-## Multiple files
-
-### Notation
+## Notes: Commit refs
 
 * `HEAD` refers to the current commit.
 * `HEAD~<n>` refers to the `nth` generation ancestor of `HEAD`, following only the first parents.
@@ -10,6 +8,8 @@
 * If `HEAD` has two parents as the result of a merge, `HEAD^2` refers to second parent of `HEAD`.
   Note that in this case, `HEAD~2` and `HEAD^2` point to different commits.
 * If `HEAD` has only one parent, `HEAD~2` refers to the parent's parent, and is equiv. to `HEAD^2`.
+
+## Diff multiple files
 
 ### Compare working copy files to current commit
 
@@ -31,14 +31,14 @@
 
     git diff HEAD^2
 
-### Compare all files in two branches
+### Compare two named branches
 
     git diff <branch-1>..<branch-2>
 
 Use `--name-only` option to only list file names and `--dirstat`
 option to only list directories.
 
-## Specific file
+## Diff a specific file
 
 ### Compare `<filename>` with version in `previous` commit
 

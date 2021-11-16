@@ -1,6 +1,6 @@
 [Back to TOC](Home)
 
-## Notes: Commit refs
+## Note: Relative commit references
 
 * `HEAD` refers to the current commit.
 * `HEAD~<n>` refers to the `nth` generation ancestor of `HEAD`, following only the first parents.

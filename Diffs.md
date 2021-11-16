@@ -35,8 +35,8 @@
 
     git diff <branch-1>..<branch-2>
 
-Use `--name-only` option to only list file names and `--dirstat`
-option to only list directories.
+* Use `--name-only` option to only list file names and `--dirstat`
+  option to only list directories.
 
 ## Diff a specific file
 
@@ -54,4 +54,4 @@ option to only list directories.
 
 ### Compare `<filename>` in two named branches
 
-`git diff <branch-1>..<branch-2> <path/to/filename>`
+    git diff <branch-1>..<branch-2> <path/to/filename>

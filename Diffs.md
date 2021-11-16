@@ -5,8 +5,9 @@
 * `HEAD` refers to the current commit.
 * `HEAD~<n>` refers to the `nth` generation ancestor of `HEAD`, following only the first parents.
 * `HEAD^` refers to first parent of `HEAD`, equiv. to `HEAD~1`.
-* If `HEAD` has two parents as the result of a merge, `HEAD^2` refers to second parent of `HEAD`.
-  Note that in this case, `HEAD~2` and `HEAD^2` point to different commits.
+* If `HEAD` has two parents as the result of a merge, `HEAD^2` refers to second parent of `HEAD`,
+  while `HEAD~2` refers to the first parent of the first parent of `HEAD` (i.e., `HEAD^2`
+  and `HEAD~2` point to different commits).
 * If `HEAD` has only one parent, `HEAD~2` refers to the parent's parent, and is equiv. to `HEAD^2`.
 
 ## Diff multiple files

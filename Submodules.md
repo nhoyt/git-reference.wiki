@@ -1,20 +1,24 @@
 ## Adding a submodule
 
-    git submodule add <url> [folder]
-    git commit -am "Added submodule [folder]"
+Assuming that the submodule will be located directly under the root folder of the working copy, issue the following commands:
+
+    git submodule add <url> <submodule-name>
+
+    git commit -am "Added submodule <submodule-name>"
+
     git diff --cached --submodule
 
 ## Cloning a repository that has submodules
 
 These three commands:
 
-    git clone <repo-with-submodules>
+    git clone <uri-of-repo-with-submodules>
     git submodule init
     git submodule update
 
 are equivalent to this single command:
 
-    git clone --recursive <repo-with-submodules>
+    git clone --recursive <uri-of-repo-with-submodules>
 
 Important notes:
 
@@ -22,25 +26,23 @@ Important notes:
 
 1. Once you have done one of the above, if you plan to make any changes to submodule files, be sure to `cd` into each submodule folder and checkout the `main` branch, e.g.,
 
-    cd <submodule-folder>
+    cd <submodule-name>
     git checkout main
 
-Otherwise you will remain in a detached `HEAD` state and will
-not be able to commit or push changes.
+Otherwise you will remain in a detached `HEAD` state and will not be able to commit or push changes.
 
 ## To make changes in your submodule
 
 First check out a branch (usually `main`).
 
-Important note: If you skip this step, the submodule will remain
-in a detached `HEAD` state.
+Important note: If you skip this step, the submodule will remain in a detached `HEAD` state.
 
     cd <submodule-name>
     git checkout main
 
 Then `add`, `commit` and `push` changes to submodule remote.
 
-Finally, `cd` out of the submodule subdirectory to the parent repo working copy:
+Finally, `cd` out of the submodule folder to the parent repo working copy:
 
     cd ..
 
@@ -76,12 +78,13 @@ and then use the shorter command (from the parent repo):
 
 ## Updating submodules in your working copy
 
-These two commands:
+These three commands:
 
+    cd <submodule-name>
     git fetch
     git merge origin/main
 
-are equivalent to:
+are equivalent to issuing the following command from the repository root:
 
     git submodule update --remote <submodule-name>
 
@@ -100,4 +103,4 @@ Use the following three commands:
 ## What certain commands actually do:
 
     git submodule update --remote <submodule-name>  =>
-    cd <submodule-name> && git fetch && git merge origin/master
+    cd <submodule-name> && git fetch && git merge origin/main

@@ -68,6 +68,12 @@ To push commits in the main project and all submodules
 
     git push --recurse-submodules=on-demand
 
+## To initialize a submodule in a different working copy of the repository
+
+When a submodule was added to your repository from elsewhere, and the changes were pushed to the upstream remote, use the following command:
+
+    git submodule update --init <submodule-name>
+
 ## To pull the latest changes for all submodules and the main repo simultaneously
 
 Use the following command from the parent repo:

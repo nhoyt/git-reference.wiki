@@ -1,6 +1,8 @@
 ## Adding a submodule
 
-Assuming that the submodule will be located directly under the root folder of the working copy, issue the following commands:
+Assuming that the submodule will be located directly under the root folder of your working copy, issue the following commands:
+
+    cd <my-repo-working-copy>
 
     git submodule add <url> <submodule-name>
 

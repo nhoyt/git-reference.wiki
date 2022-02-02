@@ -90,7 +90,6 @@ are equivalent to issuing the following command from the repository root:
 
 The above command(s) will pull in any upstream changes.
 
-----------------------------------------------------------------
 ## To remove a submodule
 
 Use the following three commands:
@@ -99,7 +98,6 @@ Use the following three commands:
     git rm <submodule-name>
     rm -rf .git/modules/<submodule-name>
 
-----------------------------------------------------------------
 ## What certain commands actually do:
 
     git submodule update --remote <submodule-name>  =>

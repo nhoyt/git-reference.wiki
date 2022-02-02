@@ -72,7 +72,7 @@ To push commits in the main project and all submodules
 
 Use the following command from the parent repo:
 
-    git pull origin <branch-name-of-parent-repo> --recurse-submodules
+    git pull origin <branch-name> --recurse-submodules
 
 Assuming each submodule is tracking the `main` branch, you can add the following line in your `.gitmodules` file, in the section for the corresponding submodule:
 
@@ -90,7 +90,7 @@ These three commands:
     git fetch
     git merge origin/main
 
-are equivalent to issuing the following command from the repository root:
+are equivalent to issuing the following command from the root folder of your working copy:
 
     git submodule update --remote <submodule-name>
 

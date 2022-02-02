@@ -6,4 +6,5 @@
 * [Miscellaneous](wiki/Miscellaneous)
 * [Remotes](wiki/Remotes)
 * [Reset & Revert](wiki/Reset-&-Revert)
+* [Submodules](wiki/Submodules)
 * [Tags](wiki/Tags)

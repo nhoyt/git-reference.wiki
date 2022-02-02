@@ -1,3 +1,5 @@
+[Back to TOC](Home)
+
 ## Adding a submodule
 
 Assuming that the submodule will be located directly under the root folder of your working copy, issue the following commands:

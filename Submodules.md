@@ -4,7 +4,7 @@
 
 Assuming that the submodule will be located directly under the root folder of your working copy, issue the following commands:
 
-    cd <my-repo-working-copy>
+    cd <my-repo>
 
     git submodule add <url> <submodule-name>
 
@@ -53,7 +53,9 @@ Finally, `cd` out of the submodule folder to the parent repo working copy:
 If you do a `git status` you will see that `<submodule-name>` has been modified. You can then `add`, `commit` and `push` those changes to the parent repo remote.
 
     git add <submodule-name>
+
     git commit -m "Updated ..."
+
     git push
 
 ## When ready to push commits in the main project
@@ -99,7 +101,9 @@ The above command(s) will pull in any upstream changes.
 Use the following three commands:
 
     git submodule deinit <submodule-name>
+
     git rm <submodule-name>
+
     rm -rf .git/modules/<submodule-name>
 
 ## What certain commands actually do:

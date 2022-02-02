@@ -106,7 +106,7 @@ Use the following three commands:
 
     rm -rf .git/modules/<submodule-name>
 
-## What certain commands actually do:
+## What certain submodule commands actually do
 
     git submodule update --remote <submodule-name>  =>
     cd <submodule-name> && git fetch && git merge origin/main

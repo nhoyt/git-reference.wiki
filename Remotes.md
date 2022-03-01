@@ -20,6 +20,10 @@
 
     git remote set-url <remote-name> <new-url>
 
+### Delete a named remote
+
+    git remote remove <remote-name>
+
 ## Update the index
 
 ### Fetch remote refs into the index

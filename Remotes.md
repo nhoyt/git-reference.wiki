@@ -14,6 +14,10 @@
 
     git remote get-url <remote-name>
 
+### Change the URL of named remote
+
+    git remote set-url <remote-name> <new-url>
+
 ## Update the index
 
 ### Fetch remote refs into the index

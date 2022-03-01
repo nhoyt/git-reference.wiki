@@ -14,6 +14,8 @@
 
     git remote get-url <remote-name>
 
+## Modify
+
 ### Change the URL of named remote
 
     git remote set-url <remote-name> <new-url>

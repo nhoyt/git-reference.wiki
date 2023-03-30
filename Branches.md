@@ -55,7 +55,7 @@ Note: The default for `[remote-name]` is `origin`
 
     git fetch [remote-name] --prune
 
-## stash
+## stash command
 
 Use the `stash` command when you want to save the current state of the working directory and the index, but want to go back to a clean working directory.
 
@@ -63,7 +63,7 @@ Use the `stash` command when you want to save the current state of the working d
 
 Calling `git stash` without any arguments is equivalent to `git stash push`
 
-To remove a single stashed state from the stash list and, for example, apply them to a new branch, use:
+To remove a single stashed state from the stash list and, for example, apply the changes to a new branch, use:
 
     git stash pop
 

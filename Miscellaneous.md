@@ -1,6 +1,6 @@
 [Back to TOC](Home)
 
-## stash command
+## `stash` command
 
 Use the `stash` command when you want to save the current state of the working directory and the index, but want to go back to a clean working directory.
 

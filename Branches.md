@@ -105,15 +105,8 @@ Update the default branch:
 1. Select `main` from the `Default branch` dropdown list
 2. Select 'Save'
 
-Delete the `master` branch on remote (from gitlab.com)
-
-    In Repository > Branches
-
-1. Delete the `master` branch (select trash can and confirm)
-
 #### GitHub
-
-Update the default branch
+Update the default branch:
 
     In Settings > Branches > Default branch
 

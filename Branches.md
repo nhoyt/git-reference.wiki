@@ -120,7 +120,9 @@ Delete the `master` branch on remote (from local working copy)
 
     git push origin --delete master
 
-### In other working copies after having deleted `master` on `origin`
+### In other working copies after `master` has been deleted on `origin`
+
+Fetch updates from `origin`, including new branches, and checkout `main`
 
     git fetch -p
     git checkout main
@@ -136,4 +138,3 @@ Reset tracking branch on `origin` to `main`
 Delete local branch `master`
 
     git branch -d master
-

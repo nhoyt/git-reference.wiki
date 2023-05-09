@@ -68,7 +68,7 @@ Then use this command to clear the working directory:
 NOTE: Issue first commit before switching to another branch or
 your changes will (apparently) be lost.
 
-### Rename `master` branch to `main`
+## Rename `master` branch to `main`
 
 Change directory to local working copy and checkout `master`
 
@@ -97,7 +97,7 @@ If you plan to remove the old default branch, update HEAD to point to your new d
 
     git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/main
 
-#### GitLab
+### GitLab
 Update the default branch:
 
     In Settings > Repository > Branch defaults
@@ -105,7 +105,7 @@ Update the default branch:
 1. Select `main` from the `Default branch` dropdown list
 2. Select 'Save'
 
-#### GitHub
+### GitHub
 Update the default branch:
 
     In Settings > Branches > Default branch
@@ -114,17 +114,26 @@ Update the default branch:
 2. Instead, click the 'arrows' icon to 'Switch to another branch'
 3. Select the `main` branch and then select 'Update'
 
-#### All
+### All
 
 Delete the `master` branch on remote (from local working copy)
 
     git push origin --delete master
 
-#### Unset tracking branch after deleting `master` branch on `origin`
+### In other working copies after having deleted `master` on `origin`
+
+    git fetch -p
+    git checkout main
+
+Unset tracking branch after deleting `master` branch on `origin`
 
     git branch --unset-upstream
 
-#### Reset tracking branch on `origin` to `main`
+Reset tracking branch on `origin` to `main`
 
     git branch --set-upstream-to=origin/main main
+
+Delete local branch `master`
+
+    git branch -d master
 

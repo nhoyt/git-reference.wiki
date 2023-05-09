@@ -95,10 +95,14 @@ Push the renamed `main` branch and reset the upstream branch
 
 GitLab: Update the default branch
 
-    In Settings > Repository > Default branch
+    In Settings > Repository > Branch defaults
 
-1. Select `main` from the dropdown list
+1. Select `main` from the `Default branch` dropdown list
 2. Select 'Save'
+
+If you plan to remove the old default branch, update HEAD to point to your new default branch, main:
+
+    git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/main
 
 GitLab: Delete the `master` branch on remote (from gitlab.com)
 

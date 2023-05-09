@@ -68,7 +68,7 @@ Then use this command to clear the working directory:
 NOTE: Issue first commit before switching to another branch or
 your changes will (apparently) be lost.
 
-## Rename `master` branch to `main`
+## Rename master branch to main
 
 Change directory to local working copy and checkout `master`
 

@@ -20,6 +20,10 @@
 
     git diff --cached
 
+### Compare working copy files to those on origin
+
+    git diff origin OR git diff origin/<branch-name>
+
 ### Compare current commit to its first parent
 
     git diff HEAD^
@@ -56,3 +60,7 @@
 ### Compare `<filename>` in two named branches
 
     git diff <branch-1>..<branch-2> <path/to/filename>
+
+### Compare working copy of `<filename>` with version on remote
+
+    git diff origin/main -- <filename>

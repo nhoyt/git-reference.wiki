@@ -20,9 +20,14 @@
 
     git diff --cached
 
-### Compare working copy files to those on origin
+### Compare working copy files to those on `<remote-name>`
 
-    git diff origin OR git diff origin/<branch-name>
+    git diff `<remote-name>`[/`<branch-name>`]        # git diff origin/main
+
+or more generally, if comparing to tracking branch
+
+    git diff <remote-name>
+
 
 ### Compare current commit to its first parent
 

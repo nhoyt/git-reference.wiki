@@ -68,4 +68,4 @@ or more generally, if comparing to tracking branch
 
 ### Compare working copy of `<filename>` with version on remote
 
-    git diff <remote-name>[/<branch-name>] -- <filename>    # git diff origin/main -- <filename>
+    git diff <remote-name>[/<branch-name>] -- <filename>        # git diff origin/main -- <filename>

@@ -22,7 +22,7 @@
 
 ### Compare working copy files to those on `<remote-name>`
 
-    git diff `<remote-name>`[/`<branch-name>`]        # git diff origin/main
+    git diff <remote-name>[/<branch-name>]        # git diff origin/main
 
 or more generally, if comparing to tracking branch
 
@@ -66,6 +66,6 @@ or more generally, if comparing to tracking branch
 
     git diff <branch-1>..<branch-2> <path/to/filename>
 
-### Compare working copy of `<filename>` with version on remote
+### Compare working copy of `<filename>` with version on `origin/main`
 
     git diff origin/main -- <filename>

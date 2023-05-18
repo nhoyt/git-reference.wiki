@@ -20,7 +20,7 @@
 
     git diff --cached
 
-### Compare working copy files to those on `<remote-name>`
+### Compare working copy files to those on remote
 
     git diff <remote-name>[/<branch-name>]        # git diff origin/main
 

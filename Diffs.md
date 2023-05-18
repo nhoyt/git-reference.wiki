@@ -66,6 +66,6 @@ or more generally, if comparing to tracking branch
 
     git diff <branch-1>..<branch-2> <path/to/filename>
 
-### Compare working copy of `<filename>` with version on `origin/main`
+### Compare working copy of `<filename>` with version on remote
 
-    git diff origin/main -- <filename>
+    git diff <remote-name>[/<branch-name>] -- <filename>    # git diff origin/main -- <filename>

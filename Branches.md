@@ -108,7 +108,7 @@ Update the default branch:
 ### GitHub
 Update the default branch:
 
-    In Settings > Branches > Default branch
+    In Settings > General > Default branch
 
 1. Don't click the 'pencil' icon to 'Rename branch'
 2. Instead, click the 'arrows' icon to 'Switch to another branch'

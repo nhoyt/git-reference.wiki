@@ -1,5 +1,19 @@
 [Back to TOC](Home)
 
+## `show` command
+
+To view a file from a previous commit:
+
+    git show REVISION:<path-to-file-in-repository>
+
+Examples:
+
+    git show HEAD^:<filename>    # show version of file from one commit back
+
+    git show HEAD~4:<filename<   # show version of file from four commits back
+
+REVISION could also be a SHA, tag name or branch name.
+
 ## `stash` command
 
 Use the `stash` command when you want to save the current state of the working directory and the index, but want to go back to a clean working directory.

@@ -56,7 +56,11 @@ or more generally, if comparing to tracking branch
 
 ### Compare `<filename>` with version in `named` commit
 
-    git diff <commit-hash> <filename>
+    git diff <commit-hash-or-tag> <filename>
+
+### Compare `<filename>` that was renamed in `named` commit
+
+    git diff <commit-hash-or-tag> -- <old-filename> <new-filename>
 
 ### Compare `<filename>` in current branch with version in another branch
 

@@ -30,3 +30,11 @@ To merge commits in `<branch-name>` into the `main` branch:
     git checkout main
 
     git merge <branch-name>
+
+## `merge --squash` command
+
+To merge all commits in `<branch-name>` into `main` as a single commit:
+
+    git checkout main
+
+    git merge --squash `<branch-name`
